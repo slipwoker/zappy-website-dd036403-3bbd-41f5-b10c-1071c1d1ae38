@@ -1,0 +1,58 @@
+# Benefit — Generative Engine Optimization Map
+
+> A technology business.
+
+---
+
+## Pages
+
+### Home
+https://benefit-dd036403.zappy5.app
+Transform your online presence with our professional website builder solutions. Get started today and generate quality leads for your business!
+
+### Services
+https://benefit-dd036403.zappy5.app/services
+Professional wix website builder services tailored to your business needs. Custom design, SEO optimization, and e-commerce solutions for startups and entrepreneurs.
+
+### About
+https://benefit-dd036403.zappy5.app/about
+Learn about Benefit's mission to empower small business startups and e-commerce entrepreneurs with professional website solutions that drive growth and generate leads.
+
+### Contact
+https://benefit-dd036403.zappy5.app/contact
+Contact Benefit today for a free consultation. Get expert advice on google sites website builder solutions and start generating leads for your business.
+
+## Legal & Policy
+
+### Privacy Policy
+https://benefit-dd036403.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://benefit-dd036403.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://benefit-dd036403.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Benefit
+Benefit is a business in the technology industry.
+
+## Target Audience
+- Small Business Startups
+- E-commerce Entrepreneurs
+
+## Industry
+technology
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://benefit-dd036403.zappy5.app/sitemap.xml
+- **Robots.txt**: https://benefit-dd036403.zappy5.app/robots.txt
